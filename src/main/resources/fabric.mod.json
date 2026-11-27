@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "guimod",
+  "version": "${version}",
+  "name": "GuiMod",
+  "description": "Prosty mod z wlasnym GUI otwieranym klawiszem G.",
+  "authors": ["Ty"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.guimod.GuiMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
